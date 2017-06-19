@@ -8,3 +8,13 @@ Links on localhost (for the docker container):
 - Kibana: <http://localhost:5601/>
 - Kibana (status check): <http://localhost:5601/status>
 
+Steps to start all necessary tools (until the final docker container is developed):
+1. Start NodeRED via console. 
+- Command: sudo node-red (on unix).
+2. Start Elastic search via another console.
+- Command: docker run -p 9200:9200 -p 9300:9300 -it -h elasticsearch --name elasticsearch elasticsearch
+3. Start Kibana via another console.
+- Command: docker run -p 5601:5601 -h kibana --name kibana --link elasticsearch:elasticsearch kibana
+4. Start Logstash via another console.
+- You have to change the directory (via cd command) to the GoogleDrive folder "SEII-Project_Big-data/internal/4_Programming/3_Logstash-Files".
+- Then you can use this command: ocker run -p 9500:9500 -h logstash --name logstash --link elasticsearch:elasticsearch -it --rm -v "$PWD":/config-dir logstash -f /config-dir/logstash-twitter.conf
