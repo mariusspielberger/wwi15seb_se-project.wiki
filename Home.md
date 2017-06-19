@@ -3,7 +3,7 @@
 - Docker: <https://hub.docker.com/r/mariusspielberger/se-project/>
 - Shared GoogleDrive folder 
 
-### Links on localhost (for the docker container):
+### Links on localhost (for the docker containers):
 - NodeRED: <http://localhost:1880/>
 - Elastic search: <http://localhost:9200/>
 - Kibana: <http://localhost:5601/>
