@@ -18,7 +18,7 @@
 - Command: docker run -p 5601:5601 -h kibana --name kibana --link elasticsearch:elasticsearch kibana
 4. Start Logstash via another console.
 - You have to change the directory (via cd command) to the GoogleDrive folder "SEII-Project_Big-data/internal/4_Programming/3_Logstash-Files".
-- Then you can use this command: ocker run -p 9500:9500 -h logstash --name logstash --link elasticsearch:elasticsearch -it --rm -v "$PWD":/config-dir logstash -f /config-dir/logstash-twitter.conf
+- Then you can use this command: docker run -p 9500:9500 -h logstash --name logstash --link elasticsearch:elasticsearch -it --rm -v "$PWD":/config-dir logstash -f /config-dir/logstash-twitter.conf
 5. Configure NodeRED.
 - Like shown in the screenshot in the GoogleDrive folder under "SEII-Project_Big-data/internal/4_Programming/4_Node-red-configuration/Configuration.png", you have to configure the Twitter account and the connection to logstash.
 - Double klick on the twitter node and add your Twitter account. In the "for"-field you could insert hashtags you want to search for (e. g. #trump,#Trump). Click on "Done".
