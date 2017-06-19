@@ -1,4 +1,5 @@
-### Other sources:
+### Sources:
+- This GitHub repository.
 - Docker: <https://hub.docker.com/r/mariusspielberger/se-project/>
 - Shared GoogleDrive folder 
 
@@ -18,3 +19,5 @@
 4. Start Logstash via another console.
 - You have to change the directory (via cd command) to the GoogleDrive folder "SEII-Project_Big-data/internal/4_Programming/3_Logstash-Files".
 - Then you can use this command: ocker run -p 9500:9500 -h logstash --name logstash --link elasticsearch:elasticsearch -it --rm -v "$PWD":/config-dir logstash -f /config-dir/logstash-twitter.conf
+5. Configure NodeRED.
+- Like shown in the screenshot below, you have to configure the Twitter account and the connection to logstash
