@@ -23,3 +23,7 @@
 - Like shown in the screenshot in the GoogleDrive folder under "SEII-Project_Big-data/internal/4_Programming/4_Node-red-configuration/Configuration.png", you have to configure the Twitter account and the connection to logstash.
 - Double klick on the twitter node and add your Twitter account. In the "for"-field you could insert hashtags you want to search for (e. g. #trump,#Trump). Click on "Done".
 - Double klick on the TCP out node and select the type "Connect to" with port "9500" at host "localhost". Click on "Done".
+
+### Errors with solutions
+- docker: Error response from daemon: Conflict. The container name "/elasticsearch" is already in use by container f7478a2d724ced60c168a02626cb18676fc416c4abf236199105282e5bcf0661. You have to remove (or rename) that container to be able to reuse that name..
+-- Use the command docker rm <container-name> (e. g. "docker rm elasticsearch" in this example)
