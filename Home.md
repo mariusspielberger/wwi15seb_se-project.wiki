@@ -9,8 +9,8 @@ Links on localhost (for the docker container):
 - Kibana (status check): <http://localhost:5601/status>
 
 Steps to start all necessary tools (until the final docker container is developed):
-1. Start NodeRED via console. 
-1.1 Command: sudo node-red (on unix).
+1. Start NodeRED via console.
+1.1. Command: sudo node-red (on unix).
 2. Start Elastic search via another console.
 2.1 Command: docker run -p 9200:9200 -p 9300:9300 -it -h elasticsearch --name elasticsearch elasticsearch
 3. Start Kibana via another console.
