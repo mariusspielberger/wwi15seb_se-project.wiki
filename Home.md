@@ -44,7 +44,9 @@
 4. Inside the container you my need to edit the "config/jvm.properties" file using vi. Press Insert to switch in insert mode. Press [Esc] and enter :wq to save and quit vi. Adjust the -xms / -xmx variables to your desired size.
     vi config/jvm.properties
 5. Run the startscript to get the stack running
+
     /bin/bash ./startup.sh
+
 6. Connect to Kibana on Port 5601; to Elastic on Port 9200 on your host machine. Send Data to logstash on 9500.
 7. If an error occurs make sure to check out the "*.stdout.log" files in the home directory
 8. Enjoy ;)
