@@ -31,3 +31,20 @@
 1. docker: Error response from daemon: Conflict. The container name "/elasticsearch" is already in use by container f7478a2d724ced60c168a02626cb18676fc416c4abf236199105282e5bcf0661. You have to remove (or rename) that container to be able to reuse that name..
 - Use the command docker rm <container-name> (e. g. "docker rm elasticsearch" in this example)
 - Then you can execute your docker run command.
+
+### Single Docker Container
+
+1. clone Git repo ;)
+2. Build base image; Navigate with cd inside the "docker-base-image" folder inside the repo. Then build using the command below. Note the --rm option is important to auto replace the base-image with possible newer versions
+    docker build --rm -t docker-base-image .
+2. Build the configured image; Navigate to the "docker-image" folder inside the repo. Then build using the command below
+    docker build --rm -t docker-image .
+3. Run the image in a container. Note again the --rm parameter which deletes the container after termination
+    docker run --rm -ti -p 9200:9200 -p 5601:5601 -p 9500:9500 --name container docker-image /bin/bash
+4. Inside the container you my need to edit the "config/jvm.properties" file using vi. Press Insert to switch in insert mode. Press [Esc] and enter :wq to save and quit vi. Adjust the -xms / -xmx variables to your desired size.
+    vi config/jvm.properties
+5. Run the startscript to get the stack running
+    /bin/bash ./startup.sh
+6. Connect to Kibana on Port 5601; to Elastic on Port 9200 on your host machine. Send Data to logstash on 9500.
+7. If an error occurs make sure to check out the "*.stdout.log" files in the home directory
+8. Enjoy ;)
