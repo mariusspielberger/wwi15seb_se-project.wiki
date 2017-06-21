@@ -4,10 +4,10 @@
 - Shared GoogleDrive folder 
 
 ### Links on localhost (for the docker containers):
-- NodeRED: <http://localhost:1880/>
-- Elastic search: <http://localhost:9200/>
-- Kibana: <http://localhost:5601/>
-- Kibana (status check): <http://localhost:5601/status>
+- NodeRED: <http://localhost:1880/> // Windows: <http://192.168.99.100:1880/>
+- Elastic search: <http://localhost:9200/> // Windows <http://192.168.99.100:9200/>
+- Kibana: <http://localhost:5601/> // Windows <http://192.168.99.100:5601/>
+- Kibana (status check): <http://localhost:5601/status> // Windows <http://192.168.99.100:5601/status>
 
 ### Single Docker Container (Preferred)
 
