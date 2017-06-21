@@ -10,6 +10,8 @@
 - Kibana: Linux/Mac: <http://localhost:5601/> // Windows <http://192.168.99.100:5601/>
 - Kibana (status check): Linux/Mac: <http://localhost:5601/status> // Windows <http://192.168.99.100:5601/status>
 
+---
+
 ### Single Docker Container with DockerHub => like an end user (Preferred)
 
 1. Run the image in a container. Note again the --rm parameter which deletes the container after termination
