@@ -10,7 +10,27 @@
 - Kibana: <http://localhost:5601/> // Windows <http://192.168.99.100:5601/>
 - Kibana (status check): <http://localhost:5601/status> // Windows <http://192.168.99.100:5601/status>
 
-### Single Docker Container (Preferred)
+### Single Docker Container with DockerHub (Preferred)
+
+1. Run the image in a container. Note again the --rm parameter which deletes the container after termination
+    
+    docker run --rm -ti -p 9200:9200 -p 5601:5601 -p 9500:9500 -p 1880:1880 --name container mariusspielberger/se-project /bin/bash
+
+2. Inside the container give elasticsearch a try by typing ´´elasticsearch´´. If everything runs fine your good to go. If not adjust the ´´jvm.options´´ file inside the ´´config´´ folder to your desired needs.
+
+3. Kill the former started elasticsearch using [Ctrl][C]
+
+4. Run the startscript to get the stack running
+
+   ./startup.sh
+
+5. Connect to Kibana on Port 5601; to Elastic on Port 9200; To Node-RED on 1880 on your host machine. Send Data to logstash on 9500.
+
+6. If an error occurs make sure to check out the "*.stdout.log" files in the home directory
+
+7. Enjoy ;)
+
+### Single Docker Container
 
 1. clone Git repo ;)
 2. Build base image; Navigate with cd inside the "docker-base-image" folder inside the repo. Then build using the command below. Note the --rm option is important to auto replace the base-image with possible newer versions. Its also very important to not have any typos in the name!
