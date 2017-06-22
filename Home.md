@@ -18,7 +18,7 @@
     
     docker run --rm -ti -p 9200:9200 -p 5601:5601 -p 9500:9500 -p 1880:1880 --name container mariusspielberger/se-project
 
-2. Connect to Kibana on Port 5601; to Elastic on Port 9200; To Node-RED on 1880 on your host machine. Send Data to logstash on 9500.
+2. You can now use the links from above to start NodeRED, Elastic and Kibana.
 
 3. Enjoy ;)
 
