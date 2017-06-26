@@ -3,5 +3,5 @@
 - Then you can execute your docker run command.
 
 2. Join docker container (exec).
-- Use the command docker exec -ti <Container-Name> /bin/bash
-- You can get the conatiner name with the command docker container ls
+- Use the command "docker exec -ti <Container-Name> /bin/bash"
+- You can get the conatiner name with the command "docker container ls"
