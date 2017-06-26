@@ -16,7 +16,7 @@
 
 1. Run the image in a container. Note again the --rm parameter which deletes the container after termination
     
-    docker run --rm -ti -p 9200:9200 -p 5601:5601 -p 9500:9500 -p 1880:1880 --name container mariusspielberger/se-project
+    docker run --rm -ti -p 9200:9200 -p 5601:5601 -p 9500:9500 -p 9600:9600 -p 1880:1880 --name container mariusspielberger/se-project
 
 2. You can now use the links from above to start NodeRED, Elastic and Kibana.
 
@@ -26,7 +26,7 @@
 
 1. Run the image in a container. Note again the --rm parameter which deletes the container after termination
     
-    docker run --rm -ti -p 9200:9200 -p 5601:5601 -p 9500:9500 -p 1880:1880 --name container mariusspielberger/se-project /bin/bash
+    docker run --rm -ti -p 9200:9200 -p 5601:5601 -p 9500:9500 -p 9600:9600 -p 1880:1880 --name container mariusspielberger/se-project /bin/bash
 
 2. Inside the container give elasticsearch a try by typing ´´elasticsearch´´. If everything runs fine your good to go. If not adjust the ´´jvm.options´´ file inside the ´´config´´ folder to your desired needs.
 
