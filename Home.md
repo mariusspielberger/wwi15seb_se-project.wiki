@@ -7,6 +7,7 @@
 ### Links on localhost (for the docker containers):
 - NodeRED: Linux/Mac: <http://localhost:1880/> // Windows: <http://192.168.99.100:1880/>
 - Elastic search: Linux/Mac: <http://localhost:9200/> // Windows <http://192.168.99.100:9200/>
+- Logstash: Linux/Mac: <http://localhost:9600> // Windows: <http://192.168.99.100:9600>
 - Kibana: Linux/Mac: <http://localhost:5601/> // Windows <http://192.168.99.100:5601/>
 - Kibana (status check): Linux/Mac: <http://localhost:5601/status> // Windows <http://192.168.99.100:5601/status>
 
