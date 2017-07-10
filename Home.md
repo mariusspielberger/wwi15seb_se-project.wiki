@@ -37,7 +37,7 @@
 
 3. export snapshot to git repo; therefore continue in another terminal window in your HOST machine (terminal not in the container)
 
-   `docker cp <your-containters-name>:/usr/share/elasticsearch/snapshots <path-to-git-repo>/docker-image/snapshots
+   `docker cp <your-containters-name>:/usr/share/elasticsearch/snapshots <path-to-git-repo>/docker-image/snapshots`
 
 4. add, commit and push new snapshot
 
