@@ -26,16 +26,21 @@
 
 ### Take a snapshot and add it to git repo
 0. remove the contents of the `snapshot` folder inside the `docker-image` folder
+
 1. Run the image as written above
+
 2. create the snapshot
+
     KIBANA: `PUT _snapshot/repo/snap { "indices" : ".kibana,logstash-*" }`
 
     TERMINAL: `curl -X PUT -H 'Content-Type: application/json' -d '{"indices":".kibana,logstash-*"}' localhost:9200/_snapshot/repo/snap`
 
 3. export snapshot to git repo; therefore continue in another terminal window in your HOST machine (terminal not in the container)
+
    `docker cp <your-containters-name>:/usr/share/elasticsearch/snapshots <path-to-git-repo>/docker-image/snapshots
 
 4. add, commit and push new snapshot
+
    `git add .`
 
    `git commit -m "your message goes here"`
